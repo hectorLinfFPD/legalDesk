@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+.gitconfig
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/venv/
+**/.env
+**/backend/uploads/*
+!**/backend/uploads/.gitkeep
+
+# Node
+**/node_modules/
+**/dist/
+**/build/
+**/.eslintcache
+**/.vite/
+
+# Docker
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
